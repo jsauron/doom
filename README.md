@@ -1,7 +1,7 @@
 # Doom
 
 A Doom-like 3D game written from scratch in **C** with **SDL2**, using **raycasting**.
-Built at 42 School as the follow-up to [wolf3d](https://github.com/jsauron/wolf3d).
+Team project built at 42 School, as the follow-up to [wolf3d](https://github.com/jsauron/wolf3d).
 
 ## Features
 
@@ -64,6 +64,8 @@ Example:
 
 [MIT](LICENSE)
 
-## Author
+## Authors
 
-[Jeanne Sauron](https://github.com/jsauron)
+- [Jeanne Sauron](https://github.com/jsauron)
+- [jfortin42](https://github.com/jfortin42)
+- [Heidy Ben Yahia](https://github.com/Policonickolu)
