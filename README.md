@@ -1,37 +1,69 @@
-## Doom
-* *A Doom like game, made with raycasting*
+# Doom
 
-## demo
+A Doom-like 3D game written from scratch in **C** with **SDL2**, using **raycasting**.
+Built at 42 School as the follow-up to [wolf3d](https://github.com/jsauron/wolf3d).
+
+## Features
+
+- Raycasting 3D engine with textured walls
+- Enemies, keys, doors, posters and an exit to reach
+- Weapon with shooting animation, health and game over screen
+- Minimap
+- Built-in **map editor**
+- Custom **TGA image reader** to load textures and sprites
+- Maps loaded from simple text files
 
 ## Built with
-C language, SDL2 library, Raycasting method
 
-## Installing
-* Git clone http://github.com/jsauron/doom.git
-* brew install sdl2 sdl2_ttf sdl2_mixer sdl2_gfx sdl2_image
-* Compile it with `make`
+C · SDL2 (ttf, mixer, gfx, image) · Raycasting · [libft](https://github.com/jsauron/Libft)
 
-## Make it work
-Run `./Doom [map]`
+## Installation
 
-## Make a map
-First line : width height</br>
-Bloc 0 : void</br>
-Bloc 1 : wall</br>
-Bloc 2 : Mean</br>
-Bloc 3 : Goal</br>
-Bloc 4 : Player</br>
-Bloc 5 : Key</br>
-Bloc 6 : Door</br>
-Bloc 7 : Poster</br>
+```sh
+git clone https://github.com/jsauron/doom.git
+cd doom
+brew install sdl2 sdl2_ttf sdl2_mixer sdl2_gfx sdl2_image
+make
+```
 
+## Usage
 
-## Map Exemple
+```sh
+./Doom maps/map1
+```
+
+Three maps are included in `maps/`.
+
+## Map format
+
+The first line gives the map size (`width height`), then one digit per block:
+
+| Value | Block |
+|---|---|
+| 0 | Empty |
+| 1 | Wall |
+| 2 | Enemy |
+| 3 | Exit |
+| 4 | Player spawn |
+| 5 | Key |
+| 6 | Door |
+| 7 | Poster |
+
+Example:
 
 ```
-111111111111111100000510000001102000010000001100000011711101100161110000101111100000020101120000040000101100005000000701700000000000101100200000000101100000000001101111611111611001150000150000001100000100000031111111111111111
+6 5
+1 1 1 1 1 1
+1 4 0 5 0 1
+1 0 1 1 6 1
+1 2 0 0 3 1
+1 1 1 1 1 1
 ```
+
+## License
+
+[MIT](LICENSE)
 
 ## Author
-Jeanne Sauron
 
+[Jeanne Sauron](https://github.com/jsauron)
